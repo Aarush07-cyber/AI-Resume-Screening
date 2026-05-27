@@ -1,10 +1,4 @@
 # 🤖 AI Resume Screening System
-### 21CSC205P — Database Management Systems | SRM IST
-
-**Authors:** Devansh Verma (RA2411026011147) · Amaira Malik (RA2411026011127)  
-**Guide:** Dr. R. Beaulah Jeyavathana
-
----
 
 ## 📁 Project Structure
 
